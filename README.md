@@ -1,19 +1,15 @@
 # Brute-Force Lab — Kali + Medusa (Desafio DIO)
 
-## Resumo
 Laboratório didático para demonstrar ataques de força-bruta em ambiente controlado usando Kali Linux e Medusa contra VMs vulneráveis (Metasploitable2 / DVWA). Este repositório contém documentação, wordlists e evidências (capturas) dos testes.
 
-## Atenção legal e ética
 Todos os testes foram executados exclusivamente em ambientes controlados e de propriedade do autor (VMs em VirtualBox). A execução dos comandos aqui descritos em sistemas de terceiros é ilegal e antiética.
 
-## Ambiente (exemplo usado neste laboratório)
+## Ambientes
 - Plataforma: VirtualBox (Host-Only / Internal Network)
 - VMs utilizadas:
   - Kali Linux — IP: `192.168.56.100`
   - Metasploitable2 — IP: `192.168.56.101`
   - DVWA (opcional) — IP: `192.168.56.102`
-
-> **Atenção:** substitua os IPs acima pelos IPs reais das suas VMs antes de executar comandos.
 
 ## Ferramentas
 - Kali Linux
@@ -28,7 +24,7 @@ Todos os testes foram executados exclusivamente em ambientes controlados e de pr
 - `images/` — capturas de tela das execuções (opcional)
 - `results/` — (opcional) logs locais — adicione ao `.gitignore`
 
-## Procedimentos (exemplos)
+## Procedimentos 
 1. **Enumeração com Nmap**
 
 ```
@@ -66,20 +62,19 @@ Para cada cenário (FTP, Web, SMB) registre:
 - Resultado (acesso obtido? contas comprometidas?)
 - Recomendações de mitigação
 
-## Recomendações de mitigação (resumo)
+## Recomendações de mitigação 
 - Política de senhas fortes e uso de MFA
 - Rate limiting / lockout por tentativas falhas
 - Monitoramento de logs e alertas
 - Desativar serviços desnecessários / aplicar patches
 - Hardening SMB (desativar SMBv1, segmentação de rede)
 
-## Boas práticas ao publicar no GitHub
-- **NUNCA** adicione senhas reais em repositório público.
+## Publicar no GitHub
 - Use `/images/` para prints e anotações das execuções.
 - Inclua um `LICENSE` (ex.: MIT) se desejar.
 - Adicione `results/` ao `.gitignore` para não subir logs locais.
 
-## Exemplo de comando para tornar scripts executáveis
+## Comando para tornar scripts executáveis
 ```
 chmod +x scripts/run_tests.sh
 ```
