@@ -1,0 +1,16 @@
+# Logs e resultados locais
+results/
+
+# Sensíveis, variáveis de ambiente
+.env
+
+# Plataforma
+.vagrant/
+.vbox/
+
+# VSCode
+.vscode/
+
+# Backup/arquivos temporários
+*.log
+*.tmp
